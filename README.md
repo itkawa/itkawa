@@ -8,7 +8,7 @@
 
 Hermes contributor — [merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aitkawa+is%3Amerged).
 
-
+#
 # Software Engineer | Tech Lead | Team Lead
 
 15+ years in software engineering · 6+ years in technical leadership · Computer Science degree (Master's equivalent), Engineer-Programmer.
