@@ -1,3 +1,14 @@
+### Projects
+
+- [Screen Spawner](https://github.com/itkawa/screen-spawner) — Wireless multi-monitor solution for Linux.
+- [DDD / CQRS / Event Sourcing](https://github.com/itkawa/salary_ddd_cqrs_event-sourcing) — PHP architecture showcase in native PHP.
+- [Rover](https://github.com/itkawa/rover) — PHP logic challenge.
+
+### Open Source
+
+Hermes contributor — [merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aitkawa+is%3Amerged).
+
+
 # Software Engineer | Tech Lead | Team Lead
 
 15+ years in software engineering · 6+ years in technical leadership · Computer Science degree (Master's equivalent), Engineer-Programmer.
@@ -27,17 +38,3 @@
 - PHP-FPM load: −90%
 - Page response time: 16 → 2.5 sec
 - Recovery and successful launch of a long-stalled project
-
-### Projects
-
-- [Screen Spawner](https://github.com/itkawa/screen-spawner) — Wireless multi-monitor solution for Linux.
-- [DDD / CQRS / Event Sourcing](https://github.com/itkawa/salary_ddd_cqrs_event-sourcing) — PHP architecture showcase in native PHP.
-- [Rover](https://github.com/itkawa/rover) — PHP logic challenge.
-
-### Open Source
-
-Hermes contributor — [merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aitkawa+is%3Amerged).
-
-### Exploring
-
-Python · AI Engineering · Intelligent Automation
