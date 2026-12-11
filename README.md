@@ -10,6 +10,7 @@
 - High-volume data processing, database optimization & horizontal scaling
 - Legacy systems, reverse engineering & performance optimization
 - REST API design & development
+- ERP & CRM systems development and integration
 - Project & team crisis management
 - Technical recruitment & interviewing
 - Business analysis & solution engineering
@@ -30,7 +31,7 @@
 ### Projects
 
 - [Screen Spawner](https://github.com/itkawa/screen-spawner) — Wireless multi-monitor solution for Linux.
-- [DDD / CQRS / Event Sourcing](https://github.com/itkawa/salary_ddd_cqrs_event-sourcing) — PHP architecture showcase.
+- [DDD / CQRS / Event Sourcing](https://github.com/itkawa/salary_ddd_cqrs_event-sourcing) — PHP architecture showcase in native PHP.
 - [Rover](https://github.com/itkawa/rover) — PHP logic challenge.
 
 ### Open Source
